@@ -3,7 +3,8 @@
 持续维护的**免费网页直玩汉化 Galgame / RPG 单机清单**与**纯净无广告热门漫画索引**，彻底告别网盘限速、压缩包密码、模拟器闪退与全屏弹窗。
 
 - 在线清单直达：https://onlinegalgame.com/
-- 主力在线游玩门户（免下载/手机手柄/云存档）：https://nyaplay.com/
+- 主力在线游玩门户（214+ 款免登录直玩 + 200 部无广告竖屏漫画）：https://nyaplay.com/
+- 安卓免 JoiPlay 无密码直装 APK 专区（30 款满速直下）：https://nyaplay.com/apk
 - 防失联备用站：https://galarcade.com/
 - iOS / 手机端兼容库：https://iosgalgame.com/
 - RPG Maker MV/MZ 在线存档修改器：https://rpgsaveedit.com/
